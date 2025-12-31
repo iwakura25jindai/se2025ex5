@@ -2,6 +2,9 @@
 
 int main(void) {
   int i = 2026;
-  printf("Hello,World %d \n", i);
+  for (int j = 0; j < 3; j++) {
+    printf("Hello,World %d \n", i);
+  }
+
   return 0;
 }
