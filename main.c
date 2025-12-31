@@ -1,6 +1,7 @@
 #include <stdint.h>
 
 int main(void) {
-  printf("Hello,World\n");
+  int i = 2026;
+  printf("Hello,World %d \n", i);
   return 0;
 }
